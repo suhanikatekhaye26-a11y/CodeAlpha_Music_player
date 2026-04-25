@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Smart Music Playlist</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+
+    <h1>🎵 Smart Music Playlist</h1>
+    <p>Select by Artist or Mood</p>
+
+    <input type="text" id="searchBox" placeholder="Search song..." onkeyup="searchSongs()">
+
+    <div class="section">
+        <h3>🎤 Artist Category</h3>
+        <button onclick="filterSongs('all')">All</button>
+        <button onclick="filterSongs('bts')">BTS</button>
+        <button onclick="filterSongs('lata')">Lata</button>
+        <button onclick="filterSongs('asha')">Asha</button>
+        <button onclick="filterSongs('arijit')">Arijit</button>
+    </div>
+
+    <div class="section">
+        <h3>😊 Mood Category</h3>
+        <button onclick="filterMood('happy')">Happy</button>
+        <button onclick="filterMood('sad')">Sad</button>
+        <button onclick="filterMood('romantic')">Romantic</button>
+        <button onclick="filterMood('energy')">Energy</button>
+        <button onclick="filterMood('calm')">Calm</button>
+    </div>
+
+    <ul id="playlist"></ul>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
